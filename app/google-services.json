@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "294879579120",
+    "firebase_url": "https://notes-app-compose-learning-default-rtdb.firebaseio.com",
+    "project_id": "notes-app-compose-learning",
+    "storage_bucket": "notes-app-compose-learning.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:294879579120:android:b7c46dc2b53908069feb35",
+        "android_client_info": {
+          "package_name": "sszj.s.mytodoapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-1KQHZ5DrDG78ChfudGxTuCbx8tLpuFQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:294879579120:android:b0afe985a380295f9feb35",
+        "android_client_info": {
+          "package_name": "sszj.s.notes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-1KQHZ5DrDG78ChfudGxTuCbx8tLpuFQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
